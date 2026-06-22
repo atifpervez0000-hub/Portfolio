@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atif Pervez — UI/UX Designer</title>
+<meta name="description" content="Atif Pervez — UI/UX Designer crafting user-centric digital experiences for SaaS, fintech, and remittance platforms.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ░░ Custom cursor ░░ -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ░░ Noise overlay ░░ -->
+<div class="noise" aria-hidden="true"></div>
+
+<!-- ░░ Loader ░░ -->
+<div class="loader" id="loader">
+  <div class="loader-mark">AP</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- ░░ Nav ░░ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav-mark">AP<span>.</span></a>
+  <nav class="nav-links">
+    <a href="#work" data-label="Work"><span>01</span> Work</a>
+    <a href="#system" data-label="System"><span>02</span> System</a>
+    <a href="#about" data-label="About"><span>03</span> About</a>
+    <a href="#contact" data-label="Contact"><span>04</span> Contact</a>
+  </nav>
+  <a href="mailto:atifpervez0000@gmail.com" class="nav-cta">Let's talk</a>
+  <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ░░ Mobile menu ░░ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#work">Work</a>
+  <a href="#system">System</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-chip chip-1" data-speed="0.4">
+      <span class="chip-dot"></span> KYC flow — verified
+    </div>
+    <div class="hero-chip chip-2" data-speed="0.6">
+      onboarding · 4 screens
+    </div>
+    <div class="hero-chip chip-3" data-speed="0.3">
+      <span class="chip-dot chip-dot-b"></span> design tokens synced
+    </div>
+    <div class="hero-chip chip-4" data-speed="0.5">
+      remittance · multilingual
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-portrait">
+        <img src="assets/dp.jpg" alt="Atif Pervez — UI/UX Designer" loading="eager">
+        <span class="hero-portrait-ring"></span>
+      </div>
+      <p class="hero-eyebrow">UI/UX Designer — Karachi, Pakistan</p>
+      <h1 class="hero-title">
+        <span class="line">I design the</span>
+        <span class="line"><em>screens</em> people</span>
+        <span class="line">trust with money,</span>
+        <span class="line">health & identity.</span>
+      </h1>
+      <p class="hero-sub">
+        Atif Pervez — interfaces for remittance, healthcare, fintech and SaaS platforms used by real people making real decisions. HTML/CSS/JS literate, so what I design actually ships.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">
+          <span>View the work</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="https://behance.net/atifpervez" target="_blank" rel="noopener" class="btn btn-ghost">Behance ↗</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>Figma</span><span>·</span><span>Design Systems</span><span>·</span>
+      <span>Prototyping</span><span>·</span><span>Accessibility</span><span>·</span>
+      <span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>JavaScript</span><span>·</span>
+      <span>User Research</span><span>·</span>
+      <span>Figma</span><span>·</span><span>Design Systems</span><span>·</span>
+      <span>Prototyping</span><span>·</span><span>Accessibility</span><span>·</span>
+      <span>HTML</span><span>·</span><span>CSS</span><span>·</span><span>JavaScript</span><span>·</span>
+      <span>User Research</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ░░ WORK ░░ -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">Selected work</p>
+      <h2 class="section-title">Systems shipped<br>for real products.</h2>
+      <p class="section-note">A mix of platform UX and Behance case studies — full breakdowns linked through.</p>
+    </div>
+
+    <div class="work-list">
+
+      <article class="work-card reveal" style="--accent:#5B6CFF; --accent-soft:#5B6CFF1a;">
+        <div class="work-visual">
+          <img src="assets/clinic.jpg" alt="Clinic Appointment & Patient App UI preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Case study · Healthcare</p>
+          <h3>Clinic Appointment &amp; Patient App</h3>
+          <p>An end-to-end booking flow for clinics — patient intake, appointment scheduling and visit history, designed to lower no-show rates and ease front-desk load.</p>
+          <div class="work-foot">
+            <span>UX research · UI · Prototyping</span>
+            <a href="https://www.behance.net/gallery/242856971/Clinic-Appointment-Patient-App-UIUX-Case-Study" target="_blank" rel="noopener">View case study ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card reveal" style="--accent:#E8A23D; --accent-soft:#E8A23D1a;">
+        <div class="work-visual">
+          <img src="assets/mcok2.png" alt="Algoverse AI-driven SaaS website preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Case study · AI SaaS</p>
+          <h3>Algoverse — AI-Driven SaaS Website</h3>
+          <p>Marketing and product UI for an AI SaaS platform — clear positioning above the fold, a credible feature narrative, and conversion-focused structure.</p>
+          <div class="work-foot">
+            <span>Web UI · Visual design</span>
+            <a href="https://www.behance.net/gallery/228128923/ALGOVERSE-AI-DRIVEN-SAAS-WEBSITE" target="_blank" rel="noopener">View case study ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card reveal" style="--accent:#4FAE8E; --accent-soft:#4FAE8E1a;">
+        <div class="work-visual">
+          <img src="assets/Maxrep.png" alt="Maxrep Fitness app UI preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Case study · Fitness</p>
+          <h3>Maxrep Fitness</h3>
+          <p>A workout-tracking interface built around quick logging and visible progress — designed so consistency feels rewarding from day one, not just month three.</p>
+          <div class="work-foot">
+            <span>UI design · Iconography</span>
+            <a href="https://www.behance.net/gallery/227746141/Maxrep-Fitness" target="_blank" rel="noopener">View case study ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card reveal" style="--accent:#C95B5B; --accent-soft:#C95B5B1a;">
+        <div class="work-visual">
+          <img src="assets/UC.jpg" alt="Urban Clippers Barber Shop website preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Case study · Local business</p>
+          <h3>Urban Clippers Barber Shop</h3>
+          <p>A booking-first website for a barbershop brand — bold type, a simple service grid, and a one-tap path from homepage to confirmed appointment.</p>
+          <div class="work-foot">
+            <span>Web design · Branding</span>
+            <a href="https://www.behance.net/gallery/228130743/URBAN-CLIPPERS-BARBER-SHOP-WEBSITE" target="_blank" rel="noopener">View case study ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="work-card reveal" style="--accent:#8B7FD9; --accent-soft:#8B7FD91a;">
+        <div class="work-visual">
+          <img src="assets/edify.png" alt="Edify meditation app onboarding preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Case study · Wellness</p>
+          <h3>Edify — Meditation Onboarding</h3>
+          <p>A calm, low-friction onboarding sequence for a meditation app — pacing, motion and copy tuned to reduce first-session drop-off.</p>
+          <div class="work-foot">
+            <span>Onboarding UX · Motion</span>
+            <a href="https://www.behance.net/gallery/215131627/EDIFY-MEDITATION-ON-BOARDING" target="_blank" rel="noopener">View case study ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- <article class="work-card reveal" style="--accent:#5B6CFF; --accent-soft:#5B6CFF1a;">
+        <div class="work-visual">
+          <img src="https://picsum.photos/seed/remittance-banking-app/640/480" alt="Remittance and banking app UI preview" loading="lazy">
+        </div>
+        <div class="work-meta">
+          <p class="work-tag">Platform work · Fintech</p>
+          <h3>Remittance &amp; Banking Apps — O16 Labs</h3>
+          <p>Onboarding, KYC and multilingual money-transfer flows across remittance and banking products — designed with accessibility and usability testing built into the process.</p>
+          <div class="work-foot">
+            <span>Design systems · Research</span>
+            <a href="https://behance.net/atifpervez" target="_blank" rel="noopener">View profile ↗</a>
+          </div>
+        </div>
+      </article> -->
+
+    </div>
+
+    <a href="https://behance.net/atifpervez" target="_blank" rel="noopener" class="work-more reveal">
+      See all 12+ projects on Behance
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <!-- ░░ SYSTEM (signature interactive design-token strip) ░░ -->
+  <section class="system" id="system">
+    <div class="section-head reveal">
+      <p class="section-eyebrow">02 / How I work</p>
+      <h2 class="section-title">A design system,<br>not just a screen.</h2>
+      <p class="section-note">Hover the tokens. Every project starts here — color, type and spacing decided once, reused everywhere.</p>
+    </div>
+
+    <div class="token-board reveal">
+
+      <div class="token-row token-row--color">
+        <p class="token-label">Color <span>/ 06</span></p>
+        <div class="swatches">
+          <button class="swatch" style="--c:#0E0F11" data-name="Ink" data-hex="#0E0F11"></button>
+          <button class="swatch" style="--c:#1A1B1E" data-name="Surface" data-hex="#1A1B1E"></button>
+          <button class="swatch" style="--c:#5B6CFF" data-name="Signal" data-hex="#5B6CFF"></button>
+          <button class="swatch" style="--c:#8B8378" data-name="Stone" data-hex="#8B8378"></button>
+          <button class="swatch" style="--c:#F5F3EE" data-name="Paper" data-hex="#F5F3EE"></button>
+          <button class="swatch" style="--c:#E8A23D" data-name="Alert" data-hex="#E8A23D"></button>
+        </div>
+        <p class="token-readout" id="colorReadout">Hover a swatch</p>
+      </div>
+
+      <div class="token-row token-row--type">
+        <p class="token-label">Type scale <span>/ Fraunces + Inter</span></p>
+        <div class="type-scale">
+          <div class="type-step" style="font-size:clamp(1.4rem,3vw,2.6rem)">Aa</div>
+          <div class="type-step" style="font-size:clamp(1.1rem,2.2vw,1.8rem)">Aa</div>
+          <div class="type-step" style="font-size:1.25rem">Aa</div>
+          <div class="type-step" style="font-size:1rem">Aa</div>
+          <div class="type-step" style="font-size:0.8rem">Aa</div>
+        </div>
+      </div>
+
+      <div class="token-row token-row--space">
+        <p class="token-label">Spacing <span>/ 4pt base</span></p>
+        <div class="space-track">
+          <span style="--w:4px"></span><span style="--w:8px"></span>
+          <span style="--w:16px"></span><span style="--w:24px"></span>
+          <span style="--w:40px"></span><span style="--w:64px"></span>
+        </div>
+      </div>
+
+      <div class="token-row token-row--component">
+        <p class="token-label">Component <span>/ States</span></p>
+        <div class="component-demo">
+          <button class="demo-btn">Default</button>
+          <button class="demo-btn is-hover">Hover</button>
+          <button class="demo-btn is-active">Pressed</button>
+          <button class="demo-btn is-disabled" disabled>Disabled</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-text reveal">
+        <p class="section-eyebrow">03 / About</p>
+        <h2 class="section-title">From Bahria University<br>to production UI.</h2>
+        <p>
+          I'm a Software Engineering graduate who design systems other engineers can actually build — because I read and write HTML, CSS and JavaScript myself. That overlap is the whole point: fewer redesigns after handoff, fewer "this isn't feasible" conversations mid-sprint.
+        </p>
+        <p>
+          Over the last few years I've designed funeral-service platforms with AI-assisted obituary creation, KYC and onboarding for remittance and banking apps, HR and CRM tools for offline-first field teams, and the review/community platforms that sit behind them. The thread through all of it: complex back-end logic, made legible for the person tapping the screen.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num" data-count="4">0</span>
+            <span class="stat-label">Companies designed for</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="12">0</span>
+            <span class="stat-label">Behance case studies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="3">0</span>
+            <span class="stat-label">Years shipping UI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-side reveal">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h4>UI/UX Designer, Zenkoders</h4>
+            <p>SaaS platforms across funeral management, meal planning, e-commerce, reviews and community.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2025</span>
+            <h4>UI/UX Designer, O16 Labs</h4>
+            <p>Remittance, therapy, event, chat and banking apps — onboarding, KYC, multilingual flows.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2024</span>
+            <h4>UI Designer &amp; Email Marketer, Divine Virtuality</h4>
+            <p>Klaviyo lifecycle campaigns and on-brand email visuals to re-engage leads.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-date">2023–24</span>
+            <h4>UI Designer, Softronic Systems</h4>
+            <p>ESS app, HR tools and an offline-capable pharma CRM with reusable Figma components.</p>
+          </div>
+        </div>
+
+        <div class="cert-list">
+          <p class="token-label">Certifications</p>
+          <div class="cert-item">Foundations of UX Design — Coursera</div>
+          <div class="cert-item">Figma Design — Udemy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner reveal">
+      <p class="section-eyebrow">04 / Contact</p>
+      <h2 class="contact-title">Got a screen<br>that needs <em>solving</em>?</h2>
+      <a href="mailto:atifpervez0000@gmail.com" class="contact-email">
+        atifpervez0000@gmail.com
+      </a>
+      <div class="contact-links">
+        <a href="tel:+923186437433">+92 318 6437433</a>
+        <span>·</span>
+        <a href="https://behance.net/atifpervez" target="_blank" rel="noopener">Behance ↗</a>
+        <span>·</span>
+        <span>Karachi, Pakistan</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Atif Pervez</span>
+    <span>Built with HTML, CSS &amp; JS — no frameworks</span>
+  </footer>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
